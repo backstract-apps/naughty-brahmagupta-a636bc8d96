@@ -1,0 +1,13 @@
+apiVersion: v1
+kind: Service
+metadata:
+  name: naughty-brahmagupta-a636bc8d96-srv
+  namespace: apps-dev
+spec:
+  selector:
+    app: naughty-brahmagupta-a636bc8d96
+  ports:
+    - protocol: TCP
+      port: 80
+      targetPort: 7070
+  type: ClusterIP
